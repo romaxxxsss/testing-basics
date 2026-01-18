@@ -38,3 +38,8 @@ public class CalculatorTest {
         });
     }
 }
+
+@Test
+public void testAddNegativeNumbers() {
+    assertEquals(-5, calculator.add(-2, -3));
+}
